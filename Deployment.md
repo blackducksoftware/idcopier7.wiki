@@ -1,5 +1,3 @@
-## Deployment
-
 Step 1:  Deploy war archive into your tomcat instance
 
 Step 2:  [config_file] Establish environment variable called: 'IDCOPIER_CONFIG' that points 
